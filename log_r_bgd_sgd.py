@@ -8,7 +8,6 @@ from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_sc
 data = load_breast_cancer()
 X = data.data[:, :2]
 y = data.target
-
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 
 sc = StandardScaler()
@@ -69,3 +68,11 @@ plt.xlabel("Feature 1")
 plt.ylabel("Feature 2")
 plt.title("Logistic Regression Decision Boundary")
 plt.show()
+
+
+
+
+
+# df = pd.read_csv("data.csv")
+# X = df.iloc[:, :2].values
+# y = df.iloc[:, -1].values
